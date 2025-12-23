@@ -1,0 +1,29 @@
+admin;administrator;admin123;admin;AD
+cristiano;cristiano ronaldo;123;admin;AD
+bahlil;bahlil bahlul;123;admin;AD
+umar;bin affan;123;admin;AD
+fufufafa;fufufafa;123;admin;AD
+darwin;darwin nunez;123;admin;AD
+elon;elon musk;123;admin;AD
+hasbi;hasbi ashshiddiq;123;admin;AD
+ibrahimovic;ibrahim;123;admin;AD
+kujo;kujo;123;admin;AD
+yamal;yanto;123;admin;AD
+gilang;gilang;123;admin;AD
+zaki;jaki;123;admin;AD
+adam;adam julianto;123;admin;AD
+jokowi;jokowi dodo;123;admin;AD
+lala;lala;123;admin;AD
+prabroro;prabowo subianto;123;admin;AD
+messi;lionel messi;123;admin;AD
+opet;opet;123;admin;AD
+xavi;xavi;123;admin;AD
+tamplig;tamvan;123;admin;AD
+ronald;raimu;123;admin;AD
+sahrini;sahrin;123;admin;AD
+zaki;zaki;123;admin;AD
+walang;walang sungsang;123;admin;AD
+zamal;zamaludin;123;user;AD
+vandijk;vandijk;123;admin;AD
+neymar;neymar jr;123;admin;AD
+jamal;jamaludin;123;user;AD
